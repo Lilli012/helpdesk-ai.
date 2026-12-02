@@ -1,0 +1,91 @@
+request,category
+"My laptop takes over ten minutes to start up.",Technology
+"My desktop freezes whenever I open multiple programs.",Technology
+"The computer restarts unexpectedly several times a day.",Technology
+"My screen goes black after logging in.",Technology
+"The keyboard stops responding randomly.",Technology
+"The mouse cursor keeps lagging.",Technology
+"My device is running much slower than usual.",Technology
+"The computer crashes when I launch the photo editor.",Technology
+"The fan is constantly loud even with few apps open.",Technology
+"My monitor displays a blank screen after waking from sleep.",Technology
+"The system hangs during software updates.",Technology
+"I keep getting a blue screen error.",Technology
+"My browser crashes every time I open a new tab.",Technology
+"The laptop overheats after a short period of use.",Technology
+"The Wi-Fi disconnects only on this computer.",Technology
+"My webcam is no longer detected.",Technology
+"The printer is connected but won't print.",Technology
+"The speakers produce no sound.",Technology
+"My external monitor flickers constantly.",Technology
+"The computer becomes unresponsive after installing an update.",Technology
+"My files take an unusually long time to open.",Technology
+"The touchpad occasionally stops working.",Technology
+"The application closes without any error message.",Technology
+"The device is stuck on the loading screen.",Technology
+"My USB ports no longer recognize devices.",Technology
+"The computer slows down whenever antivirus scans begin.",Technology
+"The display resolution changes every time I restart.",Technology
+"The laptop battery drains much faster than before.",Technology
+"My headset microphone is not being detected.",Technology
+"The operating system crashes during startup.",Technology
+"I was charged twice for the same invoice.",Billing
+"I haven't received my monthly invoice yet.",Billing
+"My refund has not appeared yet.",Billing
+"I need a copy of my latest invoice.",Billing
+"Why was my subscription renewed automatically?",Billing
+"I was billed after canceling my service.",Billing
+"Please explain an unexpected charge on my account.",Billing
+"I need to update my billing address.",Billing
+"My payment was successful but my invoice still says unpaid.",Billing
+"I was charged the wrong amount.",Billing
+"Can I receive a refund for my last purchase?",Billing
+"My discount was not applied to my invoice.",Billing
+"I need to change my payment method.",Billing
+"My invoice includes an unfamiliar fee.",Billing
+"I accidentally paid the same invoice twice.",Billing
+"I need an itemized invoice for my records.",Billing
+"When will my refund be processed?",Billing
+"My payment failed even though my card is valid.",Billing
+"I need help understanding my latest bill.",Billing
+"My account still shows an outstanding balance after payment.",Billing
+"I was billed before my free trial ended.",Billing
+"Can you resend my receipt?",Billing
+"My invoice total doesn't match the quoted price.",Billing
+"I canceled my order but was still charged.",Billing
+"I need to correct the company name on my invoice.",Billing
+"My refund amount seems incorrect.",Billing
+"Why is tax included on my invoice?",Billing
+"I want to switch to annual billing.",Billing
+"My invoice is missing a recent payment.",Billing
+"I received a payment reminder after paying.",Billing
+"I forgot my password and can't sign in.",Account Access
+"My account is locked after too many login attempts.",Account Access
+"I never received the password reset email.",Account Access
+"I can't sign in even though my password is correct.",Account Access
+"I need help recovering my account.",Account Access
+"My verification code never arrives.",Account Access
+"I forgot the email linked to my account.",Account Access
+"I changed my password but still can't log in.",Account Access
+"I'm stuck in a login loop.",Account Access
+"My security questions are not being accepted.",Account Access
+"I can't access my account after enabling two-factor authentication.",Account Access
+"My recovery link says it has expired.",Account Access
+"I'm unable to verify my identity during account recovery.",Account Access
+"I accidentally locked myself out of my account.",Account Access
+"My login session expires immediately after signing in.",Account Access
+"I need to update my recovery phone number.",Account Access
+"I'm asked for a verification code I can't access.",Account Access
+"My account says it doesn't exist when I try to sign in.",Account Access
+"I can't access my account after changing my email address.",Account Access
+"My password reset link isn't working.",Account Access
+"I keep getting an invalid credentials message.",Account Access
+"I can't sign in on a new device.",Account Access
+"My account recovery request was denied.",Account Access
+"I forgot both my username and password.",Account Access
+"I can't complete the identity verification process.",Account Access
+"My authenticator app code is not accepted.",Account Access
+"I'm unable to log in after resetting my password.",Account Access
+"My account is temporarily disabled.",Account Access
+"I lost access to my backup authentication method.",Account Access
+"I need assistance unlocking my account.",Account Access
